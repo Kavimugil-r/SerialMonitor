@@ -1,0 +1,45 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# PyInstaller build files
+build/
+dist/
+*.spec
+
+# Logs
+*.log
+
+# OS-specific junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python cache
+*.pyo
+*.pyd
+*.pdb
+
+# IDE/project settings
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Executable output
+*.exe
+
+# Testing / coverage
+.coverage
+.tox/
+pytest_cache/
+htmlcov/
