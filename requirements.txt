@@ -1,0 +1,19 @@
+# Serial Monitor Dependencies with Version Constraints
+# Core GUI Framework
+PyQt5>=5.15.0,<6.0.0
+
+# Serial Communication
+pyserial>=3.5,<4.0
+
+# System Resource Monitoring
+psutil>=5.8.0,<6.0
+
+# Build Tools (Optional)
+pyinstaller>=4.0,<6.0
+
+# Development Tools (Optional)
+flake8>=4.0.0,<5.0  # Code linting
+pytest>=6.0.0,<8.0  # Testing framework
+
+# Documentation (Optional)
+markdown>=3.3.0,<4.0  # Markdown processing
